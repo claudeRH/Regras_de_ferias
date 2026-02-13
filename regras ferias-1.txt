@@ -1,0 +1,34 @@
+# Regras de Férias
+
+## 1. Controle de Aquisição do Direito às Férias
+
+### 1.1 Regra
+
+- **1.1.1** Bloquear concessão antes de completar 12 meses  
+  *(exceto férias proporcionais em rescisão)*.
+
+- **1.1.2** Alertar quando estiver próximo do vencimento do período concessivo.
+
+- **1.1.3** Gerar alerta crítico se ultrapassar 12 meses do período concessivo  
+  *(risco de férias em dobro)*.
+
+---
+
+## 2. Regra de Fracionamento
+
+### 2.1 Regra
+
+- **2.2.1** Permitir fracionamento em até **3 períodos**:
+  - **2.2.2** Um período ≥ 14 dias  
+  - **2.2.3** Demais períodos ≥ 5 dias cada  
+
+### 2.2 Bloqueios
+
+- **2.2.5** Impedir fracionamento a cada 10 dias contando com o abono;  
+  deve existir um período de gozo ≥ 14 dias.
+
+- **2.2.6** Impedir início de férias 2 dias antes de:
+  - **2.2.7** Feriado  
+  - **2.2.8** DSR  
+
+- **2.2.9** Validar que o colaborador não esteja afastado.
